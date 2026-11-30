@@ -8,6 +8,8 @@ export type Leader = {
   /** One or two lines for the card; the full bio opens on "Read more". */
   intro: string
   bio: string[]
+  /** No portrait supplied yet: the card shows initials instead */
+  noPhoto?: true
 }
 
 /** Portrait for a leader. Placeholders live in public/leadership/<slug>.jpg; overwrite them with real photos (4:5 portrait). */
@@ -136,6 +138,20 @@ export const management: Leader[] = [
     bio: [
       'Aderonke Ifedolapo Ajala is an accomplished Training and Human Resources professional with over two decades of extensive experience across administration, compliance management, regulatory standards, training operations, and organizational development. Currently serving as the Human Resources Manager at Harvestfield Industries Limited, Aderonke leads strategic talent initiatives, drives employee development, and ensures robust alignment with corporate standards and labour regulations.',
       'Throughout her distinguished career spanning more than 20 years, she has held progressive leadership roles across human resources management, administrative operations, and professional training supervision. Aderonke brings a strong, cross-functional track record in quality assurance, policy compliance, document control, root cause analysis, and strategic workforce management.',
+    ],
+  },
+  {
+    slug: 'abimbola-izu',
+    name: 'Abimbola Izu',
+    role: 'Company Secretary',
+    noPhoto: true,
+    intro: 'Lawyer and former Executive Director, Corporate and Investment Bank at Polaris Bank; Principal Advisor at Portalls Advisory Services.',
+    bio: [
+      'Abimbola Izu is a versatile professional with multi-dimensional competencies, strong relational skills and strong leadership and managerial abilities, and a tactful negotiator known for balanced, objective judgement. Her career spans banking and legal practice. She rose to become Executive Director, Corporate and Investment Bank at Polaris Bank (formerly Skye Bank), responsible for a portfolio of over USD 1bn across the oil and gas, large corporates, telecommunications, hospitality, power, agriculture, aviation and maritime services, real estate and construction sectors, retiring in February 2017 after an illustrious career.',
+      'Bimbola began her banking career with the legacy Bond Bank in 2002. Before then, she had distinguished herself as a core commercial and litigation lawyer, with experience across several leading law firms.',
+      'A member of the Institute of Directors (IOD) and the Chartered Institute of Bankers, she has attended many local and international programmes on law, corporate governance, leadership and management, including the Senior Management Programme at Lagos Business School and the Senior Executive Programme at London Business School. She is a fellow of the Rockefeller Foundation’s Leadership for Environment and Development (LEAD), and served on the Yale University Center for Environmental Law’s Committee on Rethinking Global Environmental Governance.',
+      'She has extensive board and management experience, having served, and still serving, as a director on boards across banking, pension management, downstream oil and gas, fast-moving consumer goods and healthcare.',
+      'Bimbola is presently Principal Advisor at Portalls Advisory Services, a legal advisory firm specialising in corporate and commercial practice, banking, structured finance and transaction advisory, corporate governance advisory and secretariat services.',
     ],
   },
 ]

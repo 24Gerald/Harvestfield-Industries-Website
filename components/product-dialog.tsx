@@ -50,8 +50,6 @@ export function ProductDialog({ items, slug, onChange }: { items: CatalogueItem[
         ['Active ingredients', item.composition],
         ['Formulation', formulation],
         ['Pack size', item.pack],
-        // Equipment has no rate; chemical products fall back to the label
-        ['Application rate', item.dose ?? (item.composition ? 'Follow the label, or ask our team for the right rate for your crop.' : undefined)],
       ].filter(([, value]) => value) as [string, string][])
     : []
 
@@ -118,12 +116,22 @@ export function ProductDialog({ items, slug, onChange }: { items: CatalogueItem[
               {facts.map(([label, value]) => (
                 <div key={label} className="grid grid-cols-[6.5rem_1fr] gap-3 py-2.5">
                   <dt className="font-bold text-hf-sage">{label}</dt>
-                  <dd className={label === 'Application rate' && !item.dose ? 'text-hf-sage' : 'font-semibold text-hf-forest'}>{value}</dd>
+                  <dd className="font-semibold text-hf-forest">{value}</dd>
                 </div>
               ))}
             </dl>
 
-            {item.composition && <p className="mt-3 text-[11px] leading-4 text-hf-sage">Always read the label and follow the safety advice before use.</p>}
+            {/* Chemical and biological products only: equipment has no dosage */}
+            {item.composition && (
+              <section aria-labelledby={`${item.slug}-how`} className="mt-5 rounded-2xl bg-white/80 p-4 ring-1 ring-hf-line">
+                <h3 id={`${item.slug}-how`} className="eyebrow text-[10px]">How to use</h3>
+                <p className="mt-2 text-[12px] font-bold text-hf-sage">Dosage</p>
+                <p className="mt-0.5 text-[13px] font-semibold leading-5 text-hf-forest">
+                  {item.dose ?? 'Check the dosage and directions for use printed on the product pack.'}
+                </p>
+                <p className="mt-3 text-[11px] leading-4 text-hf-sage">Always read the label and follow the safety advice before use. Ask our team if you need advice for your crop.</p>
+              </section>
+            )}
 
             <div className="mt-auto pt-5">
               <Link href={`/contact?topic=products&item=${encodeURIComponent(item.name)}`} className="hf-btn hf-btn-gold w-full justify-center px-5 py-3 text-[13px]">
