@@ -8,7 +8,7 @@ import { cn } from '@/lib/utils'
 /** The leader's portrait, or their initials on the brand green until a photo is supplied */
 function Portrait({ leader, className, alt = '' }: { leader: Leader; className: string; alt?: string }) {
   if (!leader.noPhoto) return <img src={leaderPhoto(leader.slug)} alt={alt} loading="lazy" className={className} />
-  const initials = leader.name.split(' ').map((part) => part[0]).join('').slice(0, 2)
+  const initials = leader.name.split(' ').map((part) => part[0]).slice(0, 2).join('-')
   return (
     <span role={alt ? 'img' : undefined} aria-label={alt || undefined} aria-hidden={alt ? undefined : true} className={cn(className, 'flex items-center justify-center bg-gradient-to-br from-hf-leaf to-hf-night font-serif text-hf-lime/80')}>
       <span className="leading-none">{initials}</span>
