@@ -144,7 +144,6 @@ export const management: Leader[] = [
     slug: 'abimbola-izu',
     name: 'Abimbola Izu',
     role: 'Company Secretary',
-    noPhoto: true,
     intro: 'Lawyer and former Executive Director, Corporate and Investment Bank at Polaris Bank; Principal Advisor at Portalls Advisory Services.',
     bio: [
       'Abimbola Izu is a versatile professional with multi-dimensional competencies, strong relational skills and strong leadership and managerial abilities, and a tactful negotiator known for balanced, objective judgement. Her career spans banking and legal practice. She rose to become Executive Director, Corporate and Investment Bank at Polaris Bank (formerly Skye Bank), responsible for a portfolio of over USD 1bn across the oil and gas, large corporates, telecommunications, hospitality, power, agriculture, aviation and maritime services, real estate and construction sectors, retiring in February 2017 after an illustrious career.',
