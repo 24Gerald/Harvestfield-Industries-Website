@@ -55,7 +55,7 @@ export function MediaArticle() {
     <>
       <PageHero
         crumb="Media"
-        eyebrow={`${post.tag} · ${shownDate(post)}`}
+        eyebrow={[post.tag, shownDate(post)].filter(Boolean).join(' · ')}
         title={post.title}
         description={excerptOf(post, 220)}
         image={post.cover}

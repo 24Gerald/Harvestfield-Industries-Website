@@ -15,6 +15,8 @@ export type MediaPost = {
   date: string
   /** Shown instead of the date when set, e.g. "4–5 November 2019" */
   dateLabel?: string
+  /** Show no date at all (the site's bundled field photos, which are undated) */
+  noDate?: boolean
   cover?: string
   excerpt?: string
   blocks: MediaBlock[]
@@ -38,8 +40,8 @@ export function formatDate(date: string) {
   return parsed.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
 }
 
-/** The date as shown on the site: the custom label if there is one, otherwise the formatted date */
-export const shownDate = (post: Pick<MediaPost, 'date' | 'dateLabel'>) => post.dateLabel?.trim() || formatDate(post.date)
+/** The date as shown on the site: the custom label if there is one, otherwise the formatted date; empty for undated posts */
+export const shownDate = (post: Pick<MediaPost, 'date' | 'dateLabel' | 'noDate'>) => (post.noDate ? '' : post.dateLabel?.trim() || formatDate(post.date))
 
 export const isEvent = (post: Pick<MediaPost, 'tag'>) => post.tag === 'Event'
 

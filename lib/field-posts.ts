@@ -4,7 +4,7 @@ import { basePath } from '@/lib/site-data'
 /**
  * Field photos supplied by the company, shown as Event posts on the Media page alongside the posts
  * added through the admin panel. They ship with the site, so they also show on the GitHub Pages copy.
- * The date only orders them; the card shows the place (dateLabel) because the photos are undated.
+ * They are undated, so no date is shown; the date below only orders them. The place is in each caption.
  */
 const photo = (name: string) => `${basePath}/media/field/${name}.jpg`
 
@@ -57,13 +57,13 @@ const fieldPhotos: FieldPhoto[] = [
 
 const ADDED = '2026-12-03'
 
-export const fieldPosts: MediaPost[] = fieldPhotos.map(({ slug, title, place, image, caption }, index) => ({
+export const fieldPosts: MediaPost[] = fieldPhotos.map(({ slug, title, image, caption }, index) => ({
   id: `field-${slug}`,
   slug,
   title,
   tag: 'Event',
   date: ADDED,
-  dateLabel: place,
+  noDate: true,
   cover: image,
   excerpt: caption,
   // The story page already shows the cover photo and the caption (as the excerpt), so there is no extra body

@@ -36,7 +36,7 @@ export function PostCard({ post, index = 0 }: { post: MediaPost; index?: number 
       <div className="flex flex-1 flex-col px-3 pb-3 pt-4 sm:px-4 sm:pt-5">
         <div className="flex items-center justify-between gap-3">
           <span className="rounded-full bg-hf-lime/40 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.14em] sm:text-[11px]">{post.tag}</span>
-          <span className="text-xs font-semibold text-hf-sage">{shownDate(post)}</span>
+          {shownDate(post) && <span className="text-xs font-semibold text-hf-sage">{shownDate(post)}</span>}
         </div>
         <h3 className="mt-3 text-lg font-semibold leading-[1.2] tracking-[-0.03em] sm:mt-4 sm:text-xl">{post.title}</h3>
         <p className="mt-2 line-clamp-3 flex-1 text-[14px] leading-6 text-hf-sage sm:text-[15px]">{excerptOf(post)}</p>
@@ -56,7 +56,7 @@ function FeaturedPost({ post }: { post: MediaPost }) {
       </div>
       <div className="hf-grain relative flex flex-col p-6 sm:p-12">
         <div aria-hidden className="hf-aurora opacity-60" />
-        <div className="relative flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.18em] sm:text-xs"><span className="text-hf-lime">{post.tag}</span><span className="h-1 w-1 rounded-full bg-white/40" /><span className="text-white/60">{shownDate(post)}</span></div>
+        <div className="relative flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.18em] sm:text-xs"><span className="text-hf-lime">{post.tag}</span>{shownDate(post) && <><span className="h-1 w-1 rounded-full bg-white/40" /><span className="text-white/60">{shownDate(post)}</span></>}</div>
         <h2 className="relative mt-4 text-2xl font-semibold leading-[1.1] tracking-[-0.04em] sm:mt-6 sm:text-4xl">{post.title}</h2>
         <p className="relative mt-3 line-clamp-4 text-[1rem] leading-6 text-white/65 sm:mt-5 sm:text-base sm:leading-7">{excerptOf(post, 260)}</p>
         <span className="relative mt-auto inline-flex items-center gap-2 pt-6 text-sm font-bold text-hf-lime sm:pt-8">Read the full story <ArrowUpRight size={16} className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" /></span>
@@ -73,8 +73,8 @@ function EventCard({ post, index = 0 }: { post: MediaPost; index?: number }) {
         {post.cover && <img src={post.cover} alt="" loading="lazy" className="relative h-full w-full object-cover transition duration-700 group-hover:scale-105" />}
       </div>
       <div className="flex flex-1 flex-col px-1.5 pb-2 pt-3 sm:px-3 sm:pb-3 sm:pt-4">
-        <p className="flex items-center gap-1.5 text-[10.5px] font-bold uppercase tracking-[0.1em] text-hf-moss sm:text-[11px]"><CalendarDays size={12} className="shrink-0" /> {shownDate(post)}</p>
-        <h3 className="mt-1.5 text-[14px] font-semibold leading-snug tracking-[-0.02em] max-sm:line-clamp-3 sm:mt-2 sm:text-lg sm:leading-tight">{post.title}</h3>
+        {shownDate(post) && <p className="mb-1.5 flex items-center gap-1.5 text-[10.5px] font-bold uppercase tracking-[0.1em] text-hf-moss sm:mb-2 sm:text-[11px]"><CalendarDays size={12} className="shrink-0" /> {shownDate(post)}</p>}
+        <h3 className="text-[14px] font-semibold leading-snug tracking-[-0.02em] max-sm:line-clamp-3 sm:text-lg sm:leading-tight">{post.title}</h3>
         <p className="mt-2 line-clamp-2 flex-1 text-[13px] leading-5 text-hf-sage max-sm:hidden sm:text-sm sm:leading-6">{excerptOf(post, 160)}</p>
       </div>
     </Link>
