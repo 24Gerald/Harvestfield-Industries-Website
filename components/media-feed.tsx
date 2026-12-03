@@ -4,21 +4,23 @@ import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { ArrowUpRight, CalendarDays, Newspaper } from 'lucide-react'
 import { SectionHeading } from '@/components/section-heading'
-import { excerptOf, isEvent, mediaApi, type MediaPost, postHref, shownDate } from '@/lib/media'
+import { fieldPosts } from '@/lib/field-posts'
+import { excerptOf, isEvent, mediaApi, type MediaPost, postHref, shownDate, sortPosts } from '@/lib/media'
 import { heroImage } from '@/lib/site-data'
 import { stagger } from '@/lib/utils'
 
 type FeedState = { status: 'loading' | 'ready' | 'error'; posts: MediaPost[] }
 
-/** Published posts from the media API, newest first. */
+/** Published posts from the media API plus the bundled field photos, newest first. */
 export function useMediaPosts() {
   const [state, setState] = useState<FeedState>({ status: 'loading', posts: [] })
   useEffect(() => {
     let alive = true
     fetch(`${mediaApi}/posts`, { cache: 'no-store' })
       .then((res) => (res.ok ? res.json() : Promise.reject(new Error(String(res.status)))))
-      .then((data) => alive && setState({ status: 'ready', posts: Array.isArray(data?.posts) ? data.posts : [] }))
-      .catch(() => alive && setState({ status: 'error', posts: [] }))
+      .then((data) => alive && setState({ status: 'ready', posts: sortPosts([...(Array.isArray(data?.posts) ? data.posts : []), ...fieldPosts]) }))
+      // The bundled photos still show if the API can't be reached
+      .catch(() => alive && setState({ status: 'error', posts: sortPosts(fieldPosts) }))
     return () => { alive = false }
   }, [])
   return state
