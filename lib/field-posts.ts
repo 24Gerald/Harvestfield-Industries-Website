@@ -46,6 +46,13 @@ const fieldPhotos: FieldPhoto[] = [
     image: photo('ipao-ekiti-ncga-weed-control'),
     caption: 'Nigeria Cassava Growers Association (NCGA) weed control project handled by Harvestfield Industries Limited (HIL) at Ipao, Ekiti State.',
   },
+  {
+    slug: 'staff-training-retreat-lagos',
+    title: 'Staff training session at the HIL staff retreat',
+    place: 'Lagos',
+    image: photo('lagos-staff-retreat-training'),
+    caption: 'Staff training session at the Harvestfield Industries Limited (HIL) staff retreat in Lagos.',
+  },
 ]
 
 const ADDED = '2026-12-03'
