@@ -17,6 +17,8 @@ export type MediaPost = {
   dateLabel?: string
   /** Show no date at all (the site's bundled field photos, which are undated) */
   noDate?: boolean
+  /** An outside page to send readers to from the story, e.g. a full photo gallery */
+  link?: { href: string; label: string }
   cover?: string
   excerpt?: string
   blocks: MediaBlock[]

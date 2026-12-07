@@ -8,9 +8,17 @@ import { basePath } from '@/lib/site-data'
  */
 const photo = (name: string) => `${basePath}/media/field/${name}.jpg`
 
-type FieldPhoto = { slug: string; title: string; place: string; image: string; caption: string }
+type FieldPhoto = { slug: string; title: string; place: string; image: string; caption: string; link?: MediaPost['link'] }
 
 const fieldPhotos: FieldPhoto[] = [
+  {
+    slug: 'minister-of-agriculture-visit',
+    title: 'Visit of the Honourable Minister of Agriculture and Food Security',
+    place: 'Harvestfield Industries Limited',
+    image: photo('minister-of-agriculture-visit'),
+    caption: 'The visit of the Honourable Minister of Agriculture and Food Security, Federal Ministry of Agriculture and Food Security, to Harvestfield Industries Limited.',
+    link: { href: 'https://folarinclickmediaphotos.pixieset.com/thevisitofthehonministerofagricultureandfoodsecuritytoharvestfieldindustrieslimited/', label: 'See more photos from the visit' },
+  },
   {
     slug: 'farmer-training-ilora-oyo',
     title: 'Training farmers on product usage and good agricultural practices',
@@ -57,7 +65,7 @@ const fieldPhotos: FieldPhoto[] = [
 
 const ADDED = '2026-12-03'
 
-export const fieldPosts: MediaPost[] = fieldPhotos.map(({ slug, title, image, caption }, index) => ({
+export const fieldPosts: MediaPost[] = fieldPhotos.map(({ slug, title, image, caption, link }, index) => ({
   id: `field-${slug}`,
   slug,
   title,
@@ -66,6 +74,7 @@ export const fieldPosts: MediaPost[] = fieldPhotos.map(({ slug, title, image, ca
   noDate: true,
   cover: image,
   excerpt: caption,
+  link,
   // The story page already shows the cover photo and the caption (as the excerpt), so there is no extra body
   blocks: [],
   published: true,

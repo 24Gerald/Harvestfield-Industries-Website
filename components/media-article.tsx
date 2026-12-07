@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { useEffect, useState } from 'react'
-import { ArrowLeft, Check, Link2 } from 'lucide-react'
+import { ArrowLeft, ArrowUpRight, Check, Link2 } from 'lucide-react'
 import { PostCard, useMediaPosts } from '@/components/media-feed'
 import { PageHero } from '@/components/page-hero'
 import { PostBody } from '@/components/post-body'
@@ -65,6 +65,11 @@ export function MediaArticle() {
       <article className="mx-auto max-w-3xl px-5 py-10 sm:py-16 lg:py-20">
         {post.cover && <img src={post.cover} alt="" className="hf-pop mb-8 w-full rounded-3xl object-cover shadow-[0_30px_60px_-35px_rgba(16,47,37,.6)] sm:mb-12" />}
         <PostBody blocks={post.blocks} />
+        {post.link && (
+          <a href={post.link.href} target="_blank" rel="noopener noreferrer" className="hf-btn hf-btn-forest mt-2 px-6 py-3.5 text-sm">
+            {post.link.label} <ArrowUpRight size={16} />
+          </a>
+        )}
         <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-hf-line pt-6 sm:mt-14">
           <Link href="/media" className="hf-link text-sm"><ArrowLeft size={15} /> All stories</Link>
           <button type="button" onClick={share} className="hf-btn hf-btn-outline px-4 py-2.5 text-[13px]">
