@@ -31,6 +31,8 @@ export const heroImage = photos.fieldTeam
 export const pageHeroImages = {
   /** Free Unsplash stock photo of an empty boardroom, until a photo of Harvestfield's own boardroom is supplied */
   leadership: 'https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&w=1920&q=80',
+  /** Aerial photo of the Harvestfield Free Trade Zone, supplied by the company */
+  freeTradeZone: `${basePath}/banners/free-trade-zone.jpg`,
 }
 export const isoLogo = `${basePath}/iso-logo.png`
 
