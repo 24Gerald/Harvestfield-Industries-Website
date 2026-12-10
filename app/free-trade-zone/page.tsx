@@ -4,7 +4,7 @@ import { ArrowUpRight, Anchor, Phone, Route, ShieldCheck } from 'lucide-react'
 import { CtaBand } from '@/components/cta-band'
 import { PageHero } from '@/components/page-hero'
 import { SectionHeading } from '@/components/section-heading'
-import { contact, ftzAudiences, ftzBenefits, ftzStats, ftzQuote, healthcareUrl, pageHeroImages, photos } from '@/lib/site-data'
+import { contact, ftzAudiences, ftzBenefits, ftzQuote, healthcareUrl, pageHeroImages } from '@/lib/site-data'
 import { stagger } from '@/lib/utils'
 
 export const metadata: Metadata = {
@@ -33,17 +33,6 @@ export default function FreeTradeZonePage() {
         <Link href="/contact?topic=ftz" className="hf-btn hf-btn-lime px-6 py-4 text-sm">Enquire about the FTZ <ArrowUpRight size={16} /></Link>
         <a href={contact.phoneHref} className="hf-btn hf-btn-glass px-6 py-4 text-sm"><Phone size={15} /> Talk to our team</a>
       </PageHero>
-
-      <section className="relative z-10 mx-auto -mt-8 max-w-[1320px] px-5 sm:-mt-12 lg:-mt-16 lg:px-10">
-        <div className="grid grid-cols-2 gap-2 sm:gap-4">
-          {ftzStats.map(({ value, label }, index) => (
-            <div key={value} className="hf-reveal hf-glass hf-spotlight hf-spotlight-light rounded-2xl p-3.5 sm:rounded-3xl sm:p-7" style={stagger(index, 100)}>
-              <strong className="block text-2xl font-bold tracking-[-0.05em] sm:text-5xl" data-count>{value}</strong>
-              <span className="mt-1 block text-[11px] leading-4 text-hf-sage sm:mt-2 sm:text-sm sm:leading-5">{label}</span>
-            </div>
-          ))}
-        </div>
-      </section>
 
       <section className="mx-auto grid max-w-[1320px] gap-8 px-5 py-14 sm:gap-14 sm:py-24 lg:grid-cols-2 lg:px-10 lg:py-28">
         <div className="hf-reveal" data-reveal="left">
@@ -95,7 +84,7 @@ export default function FreeTradeZonePage() {
           </div>
         </div>
         <div className="hf-reveal relative overflow-hidden rounded-[28px] sm:rounded-[32px]" data-reveal="zoom">
-          <img src={photos.farmlandAerialRoad} alt="Aerial view of farmland beside a road" className="hf-hero-image aspect-[5/4] w-full object-cover object-center" />
+          <img src={pageHeroImages.freeTradeZone} alt="Aerial view of the Harvestfield Free Trade Zone" className="hf-hero-image aspect-[5/4] w-full object-cover object-center" />
           <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-hf-night/80 via-hf-night/10 to-transparent" />
           <div className="absolute inset-x-3 bottom-3 grid grid-cols-2 gap-2 sm:inset-x-5 sm:bottom-5 sm:gap-3">
             <div className="hf-glass-dark rounded-2xl p-3 text-white sm:p-4"><Route size={18} className="text-hf-lime" /><p className="mt-2 text-[13px] font-bold leading-5 sm:mt-3 sm:text-sm">Lagos-Ibadan corridor</p><p className="mt-1 text-xs text-white/60">Road, port and customs connectivity built in</p></div>

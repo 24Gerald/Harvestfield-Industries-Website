@@ -47,7 +47,7 @@ export default function AboutPage() {
             <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-hf-night/50 via-transparent to-white/10" />
           </div>
           <div className="hf-glass hf-float absolute -bottom-6 left-5 rounded-2xl px-5 py-3.5 sm:-left-6 sm:px-6 sm:py-5">
-            <p className="eyebrow">Established</p>
+            <p className="eyebrow">Established year</p>
             <p className="mt-1 text-3xl font-bold tracking-[-0.05em] sm:text-4xl">2000</p>
           </div>
           <div className="absolute right-5 top-5 rounded-full border border-white/20 bg-hf-night/70 px-3 py-1.5 text-[11px] font-bold text-white sm:px-4 sm:py-2 sm:text-xs shadow-lg backdrop-blur-md">

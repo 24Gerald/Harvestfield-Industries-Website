@@ -104,6 +104,7 @@ export const catalogue: CatalogueItem[] = [
   { slug: 'cupa-organo', name: 'Cupa Organo', group: 'fungicides', composition: 'Water-soluble copper 6% w/w SL', use: 'Systemic organic fungicide for bacterial and fungal diseases. Also prevents and corrects copper deficiency.' },
 
   // Vector control
+  { slug: 'synera-duoforte', name: 'Synera DuoForte', group: 'mosquito-nets', formulation: 'Long-lasting insecticidal net (LLIN)', use: 'Long-lasting insecticidal net with dual active protection against malaria-carrying mosquitoes. Made in Nigeria. Ask our team about supply for programmes and distributors.' },
   { slug: 'al-cypernet', name: 'Al-Cypernet 10 SC', group: 'vector-control', composition: 'Alphacypermethrin 100 g/l SC', use: 'Pyrethroid insecticide for flying and crawling insects. For treating mosquito nets and indoor surface spraying.' },
 
   // Fertilisers

@@ -109,11 +109,6 @@ export const ftzBenefits: { title: string; short: string; text: string; icon: Lu
   { title: 'West Africa export gateway', short: 'A ready regional and international market.', text: 'Nigeria accounts for 27% of global malaria burden. Products manufactured here have a ready regional and international market.', icon: Globe },
 ]
 
-export const ftzStats = [
-  { value: '$30M+', label: 'In anchor investment capacity' },
-  { value: '600+', label: 'Jobs projected at full operation' },
-]
-
 export const ftzAudiences: { title: string; icon: LucideIcon }[] = [
   { title: 'Manufacturers', icon: Factory },
   { title: 'Packagers', icon: Package },
