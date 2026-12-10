@@ -80,7 +80,7 @@ export default function AboutPage() {
 
       <section className="mx-auto max-w-[1320px] px-5 py-14 sm:py-24 lg:px-10 lg:py-32">
         <div className="grid gap-8 sm:gap-14 lg:grid-cols-[0.8fr_1.2fr]">
-          <SectionHeading className="lg:sticky lg:top-32 lg:self-start" eyebrow="Milestones" title={<>Started in 2000. <em className="font-serif font-normal text-hf-moss">Still at it.</em></>} text="From importer to national distributor to manufacturing partner: the moments that shaped Harvestfield." />
+          <SectionHeading className="lg:sticky lg:top-32 lg:self-start" eyebrow="Milestones" title={<>Started in year 2000. <em className="font-serif font-normal text-hf-moss">Still at it.</em></>} text="From importer to national distributor to manufacturing partner: the moments that shaped Harvestfield." />
           <ol className="relative">
             <span aria-hidden className="absolute bottom-4 left-[11px] top-4 w-px bg-gradient-to-b from-hf-gold via-hf-moss/50 to-transparent" />
             {milestones.map((milestone, index) => (

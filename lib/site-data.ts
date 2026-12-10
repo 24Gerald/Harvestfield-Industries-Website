@@ -142,7 +142,7 @@ export const strategicPartners: { name: string; role: string; text: string; icon
 ]
 
 export const milestones = [
-  { marker: '2000', title: 'Harvestfield is founded', text: 'We open as an agrochemical importer with a simple belief: Nigerian farmers deserve world-class inputs at fair prices.' },
+  { marker: 'Year 2000', title: 'Harvestfield is founded', text: 'We open as an agrochemical importer with a simple belief: Nigerian farmers deserve world-class inputs at fair prices.' },
   { marker: 'Since day one', title: 'Roll Back Malaria', text: 'Malaria vector control products distributed across Nigeria as part of the national programme.' },
   { marker: 'Licence', title: 'National Aflasafe licence', text: 'We hold the national licence for Aflasafe, the biocontrol product that cuts aflatoxin in maize and groundnut by up to 99%.' },
   { marker: 'Founding member', title: 'Food Convergence Initiative', text: 'Working with government and development partners on food safety and aflatoxin control.' },
