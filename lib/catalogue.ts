@@ -34,7 +34,8 @@ export const catalogueGroups: CatalogueGroup[] = [
   { slug: 'mosquito-nets', name: 'Mosquito nets', division: 'public-health', icon: BedDouble, text: 'Insecticide-treated nets for malaria prevention.', emptyNote: 'Our net range is being added. Ask our team about supply for programmes and distributors.' },
   { slug: 'larvicides', name: 'Larvicides and LSM', division: 'public-health', icon: Droplet, text: 'Larval source management: stopping mosquitoes before they can fly.', emptyNote: 'Our larvicide and LSM range is being added. Ask our team about supply.' },
   { slug: 'vector-control', name: 'Net treatment and indoor spraying', division: 'public-health', icon: HeartPulse, text: 'For treating mosquito nets and indoor residual spraying.' },
-  { slug: 'sprayers', name: 'Sprayers', division: 'spraying-equipment', icon: SprayCan, text: 'Field-ready sprayers from trusted makers.' },
+  { slug: 'knapsack-sprayers', name: 'Knapsack sprayers', division: 'spraying-equipment', icon: SprayCan, text: 'Knapsack sprayers carried on the back, for smallholder and field spraying.' },
+  { slug: 'sprayers', name: 'Other sprayers', division: 'spraying-equipment', icon: SprayCan, text: 'Field-ready sprayers from trusted makers.' },
   { slug: 'store-fumigants', name: 'Store fumigants', division: 'post-harvest', icon: Warehouse, text: 'Protect stored grain and produce from insect pests.' },
 ]
 
@@ -114,12 +115,13 @@ export const catalogue: CatalogueItem[] = [
   { slug: 'aflasafe-biocontrol', name: 'Aflasafe', group: 'biologicals', composition: 'Atoxigenic Aspergillus flavus strains native to Nigeria', formulation: 'Biocontrol on a sorghum grain carrier', noImage: true, use: 'Biocontrol product that cuts aflatoxin in maize and groundnut by up to 99%. Harvestfield holds the national Aflasafe licence.' },
 
   // Sprayers
-  { slug: 'reliable-sprayer', name: 'Reliable Sprayer', group: 'sprayers', noImage: true, use: 'Agricultural sprayer. Ask our team for models, specifications and availability.' },
+  { slug: 'cp15-standard', name: 'CP 15 Standard', group: 'knapsack-sprayers', use: 'Manual knapsack sprayer. Ask our team for specifications and availability.' },
+  { slug: 'cp15-confort', name: 'CP 15 Confort', group: 'knapsack-sprayers', use: 'Manual knapsack sprayer. Ask our team for specifications and availability.' },
+  { slug: 'cp3-confort', name: 'CP 3 Confort', group: 'knapsack-sprayers', use: 'Manual knapsack sprayer. Ask our team for specifications and availability.' },
+  { slug: 'cp3-standard', name: 'CP 3 Standard', group: 'knapsack-sprayers', use: 'Manual knapsack sprayer. Ask our team for specifications and availability.' },
+  { slug: 'reliable', name: 'Reliable', group: 'knapsack-sprayers', use: 'Engine-powered knapsack sprayer with a 25-litre tank. Ask our team for specifications and availability.' },
   { slug: 'kingpower', name: 'Kingpower', group: 'sprayers', noImage: true, use: 'Agricultural sprayer. Ask our team for models, specifications and availability.' },
   { slug: 'mistari', name: 'Mistari', group: 'sprayers', noImage: true, use: 'Agricultural sprayer. Ask our team for models, specifications and availability.' },
-  { slug: 'cp15', name: 'CP15', group: 'sprayers', noImage: true, use: 'Agricultural sprayer. Ask our team for specifications and availability.' },
-  { slug: 'cp3', name: 'CP3', group: 'sprayers', noImage: true, use: 'Agricultural sprayer. Ask our team for specifications and availability.' },
-  { slug: 'cp-standard', name: 'CP Standard', group: 'sprayers', noImage: true, use: 'Agricultural sprayer. Ask our team for specifications and availability.' },
   { slug: 'spraywell', name: 'Spraywell', group: 'sprayers', noImage: true, use: 'Agricultural sprayer. Ask our team for models, specifications and availability.' },
 
   // Store fumigants
