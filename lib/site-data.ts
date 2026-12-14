@@ -33,6 +33,8 @@ export const pageHeroImages = {
   leadership: 'https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&w=1920&q=80',
   /** Free Unsplash stock photo of a business handshake, for the Partners page */
   partners: 'https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1920&q=80',
+  /** Photo of the Harvestfield office building, supplied by the company */
+  offices: `${basePath}/banners/offices.jpg`,
   /** Aerial photo of the Harvestfield Free Trade Zone, supplied by the company */
   freeTradeZone: `${basePath}/banners/free-trade-zone.jpg`,
 }

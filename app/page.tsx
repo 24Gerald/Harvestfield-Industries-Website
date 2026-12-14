@@ -9,7 +9,7 @@ import { stagger } from '@/lib/utils'
 export default function Page() {
   return (
     <div className="overflow-hidden bg-[#f5f5ed] text-[#173c2b]">
-      <section id="top" className="relative flex min-h-[35rem] items-end overflow-hidden bg-[#28583a] px-5 pb-7 pt-32 sm:min-h-[760px] sm:pb-16 sm:pt-44 lg:min-h-[820px] lg:px-10 lg:pb-24">
+      <section id="top" className="relative flex min-h-[35rem] items-end overflow-hidden bg-[#28583a] px-5 pb-7 pt-32 sm:min-h-[75svh] sm:pb-16 sm:pt-40 lg:px-10 lg:pb-14">
         <HeroBackdrop image={heroImage} alt="Aerial view of farmworkers tending a green crop field" className="absolute inset-0 h-full w-full object-cover object-center opacity-90" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#102f25]/90 via-[#173c2b]/45 to-transparent" />
         {/* Below desktop the text runs the full width, over bright sky and leaves: an even wash keeps it readable */}
@@ -18,9 +18,9 @@ export default function Page() {
         <div className="relative mx-auto w-full max-w-[1320px]">
           <div className="max-w-[760px]">
             <p className="hf-rise mb-4 flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.24em] text-[#d7e36b] sm:mb-6"><span className="h-px w-10 bg-[#d7e36b]" /> Since 2000 · Growing a better tomorrow</p>
-            <h1 className="hf-rise max-w-[760px] text-[2.5rem] font-semibold leading-[0.98] tracking-[-0.055em] text-white sm:text-7xl lg:text-[86px]" style={stagger(1, 110)}>Protecting Nigerian <em className="font-serif font-normal tracking-[-0.02em] text-[#d7e36b]">agriculture.</em></h1>
-            <p className="hf-rise mt-5 max-w-[520px] text-[1rem] leading-6 text-white/75 sm:mt-7 sm:text-base sm:leading-7" style={stagger(2, 110)}>We distribute agrochemicals, vector-control products and farming equipment across all six geopolitical zones of Nigeria. Now we are building the infrastructure to manufacture the health products Nigeria needs at home.</p>
-            <div className="hf-rise mt-6 flex flex-wrap items-center gap-2 sm:mt-9 sm:gap-4" style={stagger(3, 110)}>
+            <h1 className="hf-rise max-w-[760px] text-[2.5rem] font-semibold leading-[0.98] tracking-[-0.055em] text-white sm:text-7xl lg:text-[72px]" style={stagger(1, 110)}>Protecting Nigerian <em className="font-serif font-normal tracking-[-0.02em] text-[#d7e36b]">agriculture.</em></h1>
+            <p className="hf-rise mt-5 max-w-[520px] text-[1rem] leading-6 text-white/75 sm:mt-6 sm:text-base sm:leading-7" style={stagger(2, 110)}>We distribute agrochemicals, vector-control products and farming equipment across all six geopolitical zones of Nigeria. Now we are building the infrastructure to manufacture the health products Nigeria needs at home.</p>
+            <div className="hf-rise mt-6 flex flex-wrap items-center gap-2 sm:mt-7 sm:gap-4" style={stagger(3, 110)}>
               <Link href="/products" className="hf-btn hf-btn-lime px-6 py-4 text-sm">Explore our products <ArrowUpRight size={16} /></Link>
               <StoryVideoButton />
             </div>
